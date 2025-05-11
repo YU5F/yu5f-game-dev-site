@@ -78,7 +78,7 @@ const translations = {
         "nav.resume": "Resume",
         "nav.contact": "Contact",
 
-        "home.title": "Yusuf Çetin",
+        "home.title": "Joseph Chatin",
         "home.subtitle": "Game Developer",
 
         "about.title": "About Me",
